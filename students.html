@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Software - One Pilot</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; text-decoration: none; list-style: none; }
+        body { background-color: #f0f2f5; display: flex; min-height: 100vh; }
+     .sidebar { 
+            width: 250px; 
+            background: #fff; 
+            padding: 20px; 
+            position: fixed; 
+            height: 100%; 
+            top: 0; 
+            left: 0; 
+            z-index: 100; 
+            overflow-y: auto; /* <--- YEH JADOO WALI LINE HAI */
+        }
+      
+        .sidebar h2 { color: #5c5cff; text-align: center; margin-bottom: 20px; }
+        .sidebar ul li { margin-bottom: 15px; }
+        .sidebar ul li a { display: block; padding: 12px 15px; color: #555; border-radius: 10px; transition: 0.3s; }
+        .sidebar ul li a:hover, .sidebar ul li a.active { background-color: #5c5cff; color: white; }
+        .sidebar ul li a i { margin-right: 10px; width: 20px; }
+        .main-content { margin-left: 250px; width: calc(100% - 250px); padding: 30px; }
+        .grid-container { display: flex; flex-wrap: wrap; gap: 25px; justify-content: center; }
+        .search-container { text-align: center; margin-bottom: 30px; }
+        .search-input { width: 100%; max-width: 500px; padding: 15px; border: 2px solid #5c5cff; border-radius: 50px; outline: none; font-size: 16px; transition: 0.3s; box-shadow: 0 5px 15px rgba(92, 92, 255, 0.1); }
+        .search-input:focus { box-shadow: 0 5px 20px rgba(92, 92, 255, 0.3); transform: scale(1.01); }
+        .card { background: #fff; width: 220px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: 0.3s; display: flex; flex-direction: column; overflow: hidden; margin-bottom: 20px; color: #333; }
+        .card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.1); cursor: pointer; }
+        .card-body { padding: 25px; text-align: center; flex-grow: 1; }
+        .card-img { width: 150px; height: 150px; object-fit: contain; margin-bottom: 20px; display: block; margin-left: auto; margin-right: auto; }
+        .card h3 { font-size: 16px; color: #444; margin-bottom: 5px; }
+        .dotted { border-bottom: 2px dotted #eee; margin: 10px auto; width: 40px; }
+        .card-btn { background: #5c5cff; color: white; text-align: center; padding: 12px; font-weight: 500; transition: 0.3s; }
+        .card:hover .card-btn { background: #4a4ae0; }
+    </style>
+</head>
+<body>
+    <nav class="sidebar">
+        <h2>One Pilot</h2>
+        <div style="text-align: center; margin-bottom: 30px;">
+            <img src="https://i.pinimg.com/736x/c6/77/12/c6771287e26d0cfeb54113232efbdc60.jpg" style="width: 170px; height: 170px; object-fit: cover; border-radius: 50%; border: 3px solid #5c5cff; padding: 3px;">
+            <div style="margin-top: 15px; font-weight: 600; color: #333; font-size: 16px;">
+                <i class="fa-solid fa-phone" style="color: #5c5cff; margin-right: 5px;"></i> 0300-568-2345
+            </div>
+        </div>
+        <ul>
+            <li><a href="index.html"><i class="fa-solid fa-home"></i> <span>Tools</span></a></li>
+            <li><a href="categories.html"><i class="fa-solid fa-layer-group"></i> <span>New Google</span></a></li>
+            <li><a href="courses.html"><i class="fa-solid fa-book"></i> <span>Extension</span></a></li>
+            <li><a href="#" class="active"><i class="fa-solid fa-laptop-code"></i> <span>Software</span></a></li>
+            <li><a href="system.html"><i class="fa-solid fa-desktop"></i> <span>Smart Services</span></a></li>
+            <li><a href="invoice.html"><i class="fa-solid fa-file-invoice-dollar"></i> <span>Sale Invoice</span></a></li>
+            <li><a href="expense.html"><i class="fa-solid fa-wallet"></i> <span>Expense Tracker</span></a></li>
+            <li><a href="typing.html"><i class="fa-solid fa-keyboard"></i> <span>WhatsApp Services</span></a></li>
+            <li><a href="news.html"><i class="fa-solid fa-newspaper"></i> <span>Social Downloader</span></a></li>
+            <li><a href="about.html"><i class="fa-solid fa-user-tie"></i> <span>About Us</span></a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <div class="search-container">
+            <input type="text" id="cardSearch" class="search-input" placeholder="Search software..." onkeyup="filterCards()" onkeydown="openVisibleCard(event)">
+        </div>
+        <h2 style="margin-bottom: 20px; color: #333; text-align: center;">Software</h2>
+        <div class="grid-container">
+            <a href="https://www.mediafire.com/file/qtbviitz8nxv4e5/winrar-x64-701.exe/file" target="_blank" class="card">
+                <div class="card-body"><img src="https://www.rw-designer.com/icon-image/21764-256x256x32.png" class="card-img"><h3>Winrar</h3><div class="dotted"></div></div><div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+            <a href="https://www.mediafire.com/file/dyeuswvvse1tutb/vlc-3.0.20-win64.exe/file" target="_blank" class="card">
+                <div class="card-body"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/VLC_Icon.svg/1809px-VLC_Icon.svg.png" class="card-img"><h3>VLC Player</h3><div class="dotted"></div></div><div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+            <a href="https://www.mediafire.com/file/mtnrc59xb6jgepp/Foxit.exe/file" target="_blank" class="card">
+                <div class="card-body"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjv6Sr6Ty7p6sOWU_t6kkf0RqglgIUibDfyA&s" class="card-img"><h3>Foxit PDF Reader</h3><div class="dotted"></div></div><div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+            <a href="https://www.mediafire.com/file/ae641x9hy27r8zx/TypingMaster12.exe/file" target="_blank" class="card">
+                <div class="card-body"><img src="https://www.typingmaster.com/img/tm11logo.png" class="card-img"><h3>Typing Master 12</h3><div class="dotted"></div></div><div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+            <a href="https://www.mediafire.com/file/gqhv8yhh1ies24j/Microsoft_Office_2019.rar/file" target="_blank" class="card">
+                <div class="card-body"><img src="https://img.utdstc.com/icon/dcc/387/dcc38728dbc270465816a1db09b3569255ca48cfcac8047eb2088fdd78d0f8c0:200" class="card-img"><h3>MS Office 2019</h3><div class="dotted"></div></div><div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+            <a href="https://www.mediafire.com/file/tnf068euzwrphuw/HEU.rar/file" target="_blank" class="card">
+                <div class="card-body"><img src="https://media.imgcdn.org/repo/2023/03/microsoft-activation-scripts/68997f561743f-microsoft-activation-scripts-Icon.webp" class="card-img"><h3>MS Office Activator</h3><div class="dotted"></div></div><div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+            <a href="https://www.google.com/intl/en_pk/chrome/" target="_blank" class="card">
+                <div class="card-body"><img src="https://companylogos.org/wp-content/uploads/2025/02/Google-Chrome-2011-300x300.png" class="card-img"><h3>Google Chrome</h3><div class="dotted"></div></div><div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+            <a href="https://www.mediafire.com/file/v0yvppk25omtau8/Avast+Antivirus+++Key.rar/file" target="_blank" class="card">
+                <div class="card-body"><img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Avast_Software_white_logo.png" class="card-img"><h3>Avast Antivirus</h3><div class="dotted"></div></div><div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+            <a href="https://www.mediafire.com/file/opc9vp0jw6qpxgr/InPage_2009_Professional.exe/file" target="_blank" class="card">
+                <div class="card-body"><img src="https://aatayyab.wordpress.com/wp-content/uploads/2018/11/untitled5.jpg" class="card-img"><h3>Inpage Urdu</h3><div class="dotted"></div></div><div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+            <a href="https://www.mediafire.com/file/z72cpl300a9nxk7/Urdu_Phonetic_Keyboard.zip/file" target="_blank" class="card">
+                <div class="card-body"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Advanced-Installer-logo.png" class="card-img"><h3>Phonetic Keyboard</h3><div class="dotted"></div></div><div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+            <a href="https://www.mediafire.com/file/4h662qce40r3shz/ChromeSetup.exe/file" target="_blank" class="card">
+                <div class="card-body"><img src="https://upload.wikimedia.org/wikipedia/en/thumb/4/4a/CCleaner_logo_2013.png/250px-CCleaner_logo_2013.png" class="card-img"><h3>CCleaner</h3><div class="dotted"></div></div><div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+            <a href="https://www.mediafire.com/file/ef45ocsjz9xa1ab/Camtasia_9.0.rar/file" target="_blank" class="card">
+                <div class="card-body"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkhAJEdgNN1LHnKWTA9tr8S74Oe43MOpxOrw&s" class="card-img"><h3>Camtasia 9</h3><div class="dotted"></div></div><div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+            <a href="https://www.mediafire.com/file/dxfbmlv9ojsxaks/idman642build20.exe/file" target="_blank" class="card">
+                <div class="card-body"><img src="https://i0.wp.com/webkumal.com/storage/2023/03/idm.webp?fit=200%2C200&ssl=1" class="card-img"><h3>IDM</h3><div class="dotted"></div></div><div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+            <a href="https://www.mediafire.com/file/2kcanrst716v7pk/Anvi_Folder_Locker.rar/file" target="_blank" class="card">
+                <div class="card-body"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQfAsWel9afxUcJ_wVbM57GPDGPodzTmzlDQ&s" class="card-img"><h3>Folder Locker</h3><div class="dotted"></div></div><div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+            <a href="https://www.mediafire.com/file/ix4skqenek9k0yk/baidu-pc-faster-5-1-multi-win.exe/file" target="_blank" class="card">
+                <div class="card-body"><img src="https://img.utdstc.com/icon/57b/917/57b917e28888e83f6433e0178dac86ab1e9de865ed12eb1dadc0ccf62e15ffa0:200" class="card-img"><h3>Baidu PC Faster</h3><div class="dotted"></div></div><div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+            <a href="https://www.mediafire.com/file/8k5xzd8s4uql3gh/pdfgear_setup_v2.1.14.exe/file" target="_blank" class="card">
+                <div class="card-body"><img src="https://png.pngtree.com/png-clipart/20250507/original/pngtree-modern-3d-icon-stylized-pdf-document-png-image_20937175.png" class="card-img"><h3>PDFgear</h3><div class="dotted"></div></div><div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+            <a href="https://www.mediafire.com/file/d5zfvns404z2fg9/My+SnippingTool-7.rar/file" target="_blank" class="card">
+                <div class="card-body"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQLhjor9XXb6UJ2tysXIa-hl6FE-lK2NDhJQ&s" class="card-img"><h3>Snipping Tool</h3><div class="dotted"></div></div><div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+            <a href="https://www.mediafire.com/file/luhdq4yuk2v9ivu/HandBrake_V1.9.0.exe/file" target="_blank" class="card">
+                <div class="card-body"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVvp7lVmDBBaXHSyUiWQnxs8oVFI4POh2hgg&s" class="card-img"><h3>Handbrake</h3><div class="dotted"></div></div><div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+            <a href="https://www.mediafire.com/file/pma86ik023a0958/7-Zip.exe/file" target="_blank" class="card">
+                <div class="card-body"><img src="https://alternative.me/media/256/7-zip-icon-ojip13dztk5wswcp-c.png" class="card-img"><h3>7 Zip</h3><div class="dotted"></div></div><div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+            <a href="https://www.mediafire.com/file/le3u4nfl5n6l5y1/TeraCopy+Pro.zip/file" target="_blank" class="card">
+                <div class="card-body"><img src="https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxvzhTjGR3ENHVvqe_Rag8Q6i97z75tU.4MfOqVAVviXjrdLraBddputBeg0nY8b.PW0xTcTxjSFxpfthdLtWFxQ-&format=source" class="card-img"><h3>TeraCopy</h3><div class="dotted"></div></div><div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+            <a href="https://www.mediafire.com/file/4tgkilap7c6y0ck/Firefox_Installer.exe/file" target="_blank" class="card">
+                <div class="card-body"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/1200px-Firefox_logo%2C_2019.svg.png" class="card-img"><h3>Firefox</h3><div class="dotted"></div></div><div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+            <a href="https://www.mediafire.com/file/a45oay8cg9fm7xm/ClocX160.exe/file" target="_blank" class="card">
+                <div class="card-body"><img src="https://png.pngtree.com/png-clipart/20250417/original/pngtree-classic-black-wall-clock-png-image_20792315.png" class="card-img"><h3>Clocx</h3><div class="dotted"></div></div><div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+            <a href="https://www.mediafire.com/file/18ixmamnrwqbjjp/WhatsApp_Installer.exe/file" target="_blank" class="card">
+                <div class="card-body"><img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/WhatsApp_icon.png" class="card-img"><h3>WhatsApp Desktop</h3><div class="dotted"></div></div><div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+            <a href="https://www.mediafire.com/file/zxuznx5bmqfolip/Rufus.rar/file" target="_blank" class="card">
+                <div class="card-body"><img src="https://upload.wikimedia.org/wikipedia/commons/d/de/Rufus-logo.png" class="card-img"><h3>Rufus</h3><div class="dotted"></div></div><div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+            <a href="https://www.mediafire.com/file/vppayj90ku54du9/CorelDRAW+2025+Key.rar/file" target="_blank" class="card">
+                <div class="card-body"><img src="https://download.digigrownow.com/wp-content/uploads/2025/05/CorelDRAW-2025.png" class="card-img"><h3>Corel Draw 2025</h3><div class="dotted"></div></div><div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+            <a href="https://www.mediafire.com/file/atvhvfb029chwwp/Adobe+Photoshop+++Key.rar/file" target="_blank" class="card">
+                <div class="card-body"><img src="https://icons.iconarchive.com/icons/gimilkhor/adobe/256/Photoshop-7-A-icon.png" class="card-img"><h3>Adobe PS 7.0</h3><div class="dotted"></div></div><div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+            <a href="https://www.mediafire.com/file/wgn4hppg646k0ju/Filmora+++Key.rar/file" target="_blank" class="card">
+                <div class="card-body"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJ2KMWVgnolXuVjvmgQSmQ2MdzvefddzNYGQ&s" class="card-img"><h3>Filmora 2025</h3><div class="dotted"></div></div><div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+            <a href="https://www.mediafire.com/file/cggfateeukgki0y/WPS_Office﻿+++Key.rar/file" target="_blank" class="card">
+                <div class="card-body"><img src="https://cdn.iconscout.com/icon/free/png-256/free-wps-office-logo-icon-svg-download-png-8630411.png" class="card-img"><h3>WPS Office</h3><div class="dotted"></div></div><div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+            <a href="https://www.mediafire.com/file/10nj00o89p95bbc/(Driver+Easy+Professional).rar/file" target="_blank" class="card">
+                <div class="card-body"><img src="https://www.crackshere.com/wp-content/uploads/2025/05/driver-easy-pro-cracked.webp" class="card-img"><h3>Driver Easy</h3><div class="dotted"></div></div><div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+            <a href="https://www.mediafire.com/file/c2dlcmjvxa9qbey/USB+Security.rar/file" target="_blank" class="card">
+                <div class="card-body"><img src="https://static3.webx.pk/files/509/Images/sandisk-32gb---64gb-ultra-flair-usb-3.0-flash-drive-price-is-509-1493266-020424075050073.png" class="card-img"><h3>USB Security</h3><div class="dotted"></div></div><div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+        </div>
+    </main>
+    <script>
+        function filterCards() {
+            let input = document.getElementById("cardSearch").value.toLowerCase();
+            let cards = document.querySelectorAll(".card");
+            cards.forEach(card => { let h3 = card.querySelector("h3"); if (h3) { let title = h3.innerText.toLowerCase(); if (title.includes(input)) { card.style.display = ""; } else { card.style.display = "none"; } } });
+        }
+        function openVisibleCard(event) { if (event.key === "Enter") { let cards = document.querySelectorAll(".card"); for (let i = 0; i < cards.length; i++) { if (cards[i].style.display !== "none") { let link = cards[i].getAttribute("href"); window.open(link, "_blank"); break; } } } }
+    </script>
+</body>
+</html>

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Services - One Pilot</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; text-decoration: none; list-style: none; }
+        body { background-color: #f0f2f5; display: flex; min-height: 100vh; }
+        
+        /* Sidebar mein Scrollbar wala fix bhi laga diya hai */
+        .sidebar { width: 250px; background: #fff; padding: 20px; position: fixed; height: 100%; top: 0; left: 0; z-index: 100; overflow-y: auto; }
+        .sidebar h2 { color: #5c5cff; text-align: center; margin-bottom: 20px; }
+        .sidebar ul li { margin-bottom: 15px; }
+        .sidebar ul li a { display: block; padding: 12px 15px; color: #555; border-radius: 10px; transition: 0.3s; }
+        .sidebar ul li a:hover, .sidebar ul li a.active { background-color: #5c5cff; color: white; }
+        .sidebar ul li a i { margin-right: 10px; width: 20px; }
+        
+        .main-content { margin-left: 250px; width: calc(100% - 250px); padding: 30px; }
+        .grid-container { display: flex; flex-wrap: wrap; gap: 25px; justify-content: center; }
+        .search-container { text-align: center; margin-bottom: 30px; }
+        .search-input { width: 100%; max-width: 500px; padding: 15px; border: 2px solid #5c5cff; border-radius: 50px; outline: none; font-size: 16px; transition: 0.3s; box-shadow: 0 5px 15px rgba(92, 92, 255, 0.1); }
+        .search-input:focus { box-shadow: 0 5px 20px rgba(92, 92, 255, 0.3); transform: scale(1.01); }
+        .card { background: #fff; width: 220px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: 0.3s; display: flex; flex-direction: column; overflow: hidden; margin-bottom: 20px; color: #333; }
+        .card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.1); cursor: pointer; }
+        .card-body { padding: 25px; text-align: center; flex-grow: 1; }
+        .card-img { width: 150px; height: 150px; object-fit: contain; margin-bottom: 20px; display: block; margin-left: auto; margin-right: auto; }
+        .card h3 { font-size: 16px; color: #444; margin-bottom: 5px; }
+        .dotted { border-bottom: 2px dotted #eee; margin: 10px auto; width: 40px; }
+        .card-btn { background: #5c5cff; color: white; text-align: center; padding: 12px; font-weight: 500; transition: 0.3s; }
+        .card:hover .card-btn { background: #4a4ae0; }
+    </style>
+</head>
+<body>
+    <nav class="sidebar">
+        <h2>One Pilot</h2>
+        <div style="text-align: center; margin-bottom: 30px;">
+            <img src="https://i.pinimg.com/736x/c6/77/12/c6771287e26d0cfeb54113232efbdc60.jpg" style="width: 170px; height: 170px; object-fit: cover; border-radius: 50%; border: 3px solid #5c5cff; padding: 3px;">
+            <div style="margin-top: 15px; font-weight: 600; color: #333; font-size: 16px;">
+                <i class="fa-solid fa-phone" style="color: #5c5cff; margin-right: 5px;"></i> 0300-568-2345
+            </div>
+        </div>
+        <ul>
+            <li><a href="index.html"><i class="fa-solid fa-home"></i> <span>Tools</span></a></li>
+            <li><a href="categories.html"><i class="fa-solid fa-layer-group"></i> <span>New Google</span></a></li>
+            <li><a href="courses.html"><i class="fa-solid fa-book"></i> <span>Extension</span></a></li>
+            <li><a href="students.html"><i class="fa-solid fa-laptop-code"></i> <span>Software</span></a></li>
+            
+            <!-- AB YEH WALA NEELA (ACTIVE) HAI -->
+            <li><a href="#" class="active"><i class="fa-solid fa-desktop"></i> <span>Smart Services</span></a></li>
+            
+            <li><a href="invoice.html"><i class="fa-solid fa-file-invoice-dollar"></i> <span>Sale Invoice</span></a></li>
+            <li><a href="expense.html"><i class="fa-solid fa-wallet"></i> <span>Expense Tracker</span></a></li>
+            <li><a href="typing.html"><i class="fa-solid fa-keyboard"></i> <span>WhatsApp Services</span></a></li>
+            <li><a href="news.html"><i class="fa-solid fa-newspaper"></i> <span>Social Downloader</span></a></li>
+            <li><a href="about.html"><i class="fa-solid fa-user-tie"></i> <span>About Us</span></a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <div class="search-container">
+            <input type="text" id="cardSearch" class="search-input" placeholder="Search smart services..." onkeyup="filterCards()" onkeydown="openVisibleCard(event)">
+        </div>
+
+        <h2 style="margin-bottom: 20px; color: #333; text-align: center;">Smart Services</h2>
+        
+        <div class="grid-container">
+            <!-- Sample Card 1 -->
+           </a>
+<a href="https://microsoftacademy.github.io/Pro-Easy-Writer/" target="_blank" class="card">
+                <div class="card-body">
+                    <img src="https://cdn-icons-png.flaticon.com/128/1729/1729029.png" class="card-img">
+                    <h3>Essay Writer</h3>
+                    <div class="dotted"></div>
+                </div>
+                <div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>   
+        </a>
+<a href="https://microsoftacademy.github.io/Urdu-Essay-Writer/" target="_blank" class="card">
+                <div class="card-body">
+                    <img src="https://cdn-icons-png.flaticon.com/128/8135/8135972.png" class="card-img">
+                    <h3>Urdu Essay Writer</h3>
+                    <div class="dotted"></div>
+                </div>
+                <div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>    
+      <a href="https://microsoftacademy.github.io/Unique-Thesis-Writer/" target="_blank" class="card">
+                <div class="card-body">
+                    <img src="https://cdn-icons-png.flaticon.com/128/17649/17649794.png" class="card-img">
+                    <h3>Thesis Writer</h3>
+                    <div class="dotted"></div>
+                </div>
+                <div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>    
+      <a href="https://microsoftacademy.github.io/Urdu-Thesis-Writer/" target="_blank" class="card">
+                <div class="card-body">
+                    <img src="https://cdn-icons-png.flaticon.com/128/2997/2997331.png" class="card-img">
+                    <h3>Urdu Thesis Writer</h3>
+                    <div class="dotted"></div>
+                </div>
+                <div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>    
+        </a>
+<a href="https://microsoftacademy.github.io/Smart-Application-Writer/" target="_blank" class="card">
+                <div class="card-body">
+                    <img src="https://cdn-icons-png.flaticon.com/128/7082/7082408.png" class="card-img">
+                    <h3>Aplication Writer</h3>
+                    <div class="dotted"></div>
+                </div>
+                <div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>    
+        </a>
+<a href="https://microsoftacademy.github.io/Free-Email-Writer/" target="_blank" class="card">
+                <div class="card-body">
+                    <img src="https://cdn-icons-png.flaticon.com/128/7286/7286142.png" class="card-img">
+                    <h3>Email Writer</h3>
+                    <div class="dotted"></div>
+                </div>
+                <div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>    
+        </a>
+<a href="https://microsoftacademy.github.io/Pro-Story-Writers/" target="_blank" class="card">
+                <div class="card-body">
+                    <img src="https://cdn-icons-png.flaticon.com/128/708/708922.png" class="card-img">
+                    <h3>Story Writer</h3>
+                    <div class="dotted"></div>
+                </div>
+                <div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>    
+    </a>
+<a href="https://microsoftacademy.github.io/Professional-Legal-Assistant/" target="_blank" class="card">
+                <div class="card-body">
+                    <img src="https://cdn-icons-png.flaticon.com/128/10295/10295688.png" class="card-img">
+                    <h3>Legal Advise Writer</h3>
+                    <div class="dotted"></div>
+                </div>
+                <div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>    
+    </a>
+<a href="https://microsoftacademy.github.io/Plagiarism-Checker/" target="_blank" class="card">
+                <div class="card-body">
+                    <img src="https://cdn-icons-png.flaticon.com/128/8167/8167180.png" class="card-img">
+                    <h3>Plagiarism Checker</h3>
+                    <div class="dotted"></div>
+                </div>
+                <div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>    
+    </a>
+<a href="https://microsoftacademy.github.io/Article-Rewriter/" target="_blank" class="card">
+                <div class="card-body">
+                    <img src="https://cdn-icons-png.flaticon.com/128/14175/14175102.png" class="card-img">
+                    <h3>Article Rewriter</h3>
+                    <div class="dotted"></div>
+                </div>
+                <div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>    
+    </a>
+<a href="https://microsoftacademy.github.io/Text-Summarizer/" target="_blank" class="card">
+                <div class="card-body">
+                    <img src="https://cdn-icons-png.flaticon.com/128/8361/8361342.png" class="card-img">
+                    <h3>Text Summarizer</h3>
+                    <div class="dotted"></div>
+                </div>
+                <div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>    
+  
+    </a>  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+      
+      
+      
+      <a href="https://microsoftacademy.github.io/Fixed-Grammar-Checker/" target="_blank" class="card">
+                <div class="card-body">
+                    <img src="https://cdn-icons-png.flaticon.com/128/4439/4439156.png" class="card-img">
+                    <h3>Grammar Checker</h3>
+                    <div class="dotted"></div>
+                </div>
+                <div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>       
+<a href="https://microsoftacademy.github.io/Smart-Dictionary/" target="_blank" class="card">
+                <div class="card-body">
+                    <img src="https://cdn-icons-png.flaticon.com/128/3285/3285819.png" class="card-img">
+                    <h3>Smart Dictionary</h3>
+                    <div class="dotted"></div>
+                </div>
+                <div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>       
+<a href="https://microsoftacademy.github.io/SnapBeauty/" target="_blank" class="card">
+                <div class="card-body">
+                    <img src="https://cdn-icons-png.flaticon.com/128/7451/7451006.png" class="card-img">
+                    <h3>Snap Beauty</h3>
+                    <div class="dotted"></div>
+                </div>
+                <div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>       
+
+<a href="https://microsoftacademy.github.io/Image-Generator/" target="_blank" class="card">
+                <div class="card-body">
+                    <img src="https://cdn-icons-png.flaticon.com/128/2983/2983067.png" class="card-img">
+                    <h3>Image Generator</h3>
+                    <div class="dotted"></div>
+                </div>
+                <div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>
+            <a href="https://microsoftacademy.github.io/Book-Cover-Downloader/" target="_blank" class="card">
+                <div class="card-body">
+                    <img src="https://cdn-icons-png.flaticon.com/128/11462/11462534.png" class="card-img">
+                    <h3>Book Cover Downloader</h3>
+                    <div class="dotted"></div>
+                </div>
+                <div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>         
+        <a href="https://microsoftacademy.github.io/CV-Points-Generator/" target="_blank" class="card">
+                <div class="card-body">
+                    <img src="https://cdn-icons-png.flaticon.com/128/11528/11528303.png" class="card-img">
+                    <h3>CV Points Generator</h3>
+                    <div class="dotted"></div>
+                </div>
+                <div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+        <a href="https://microsoftacademy.github.io/Experience-Generator/" target="_blank" class="card">
+                <div class="card-body">
+                    <img src="https://cdn-icons-png.flaticon.com/128/16135/16135550.png" class="card-img">
+                    <h3>Experience Generator</h3>
+                    <div class="dotted"></div>
+                </div>
+                <div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+       
+          <a href="https://microsoftacademy.github.io/Sentence-Changer/" target="_blank" class="card">
+                <div class="card-body">
+                    <img src="https://cdn-icons-png.flaticon.com/128/13936/13936993.png" class="card-img">
+                    <h3>Sentence Changer</h3>
+                    <div class="dotted"></div>
+                </div>
+                <div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>         
+             
+            </a>    
+<a href="https://microsoftacademy.github.io/English-to-Urdu/" target="_blank" class="card">
+                <div class="card-body">
+                    <img src="https://media.teckiz.com/resources/header/urdu/URDU+LOGO.png" class="card-img">
+                    <h3>English to Urdu</h3>
+                    <div class="dotted"></div>
+                </div>
+                <div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>    
+     </a>    
+<a href="https://microsoftacademy.github.io/Pro-English-Grammar/" target="_blank" class="card">
+                <div class="card-body">
+                    <img src="https://cdn-icons-png.flaticon.com/128/7955/7955519.png" class="card-img">
+                    <h3>English Grammar</h3>
+                    <div class="dotted"></div>
+                </div>
+                <div class="card-btn">Click here <i class="fa-solid fa-bell"></i></div>
+            </a>    
+           </a>    
+                      
+        </div>
+    </main>
+
+    <script>
+        function filterCards() {
+            let input = document.getElementById("cardSearch").value.toLowerCase();
+            let cards = document.querySelectorAll(".card");
+            cards.forEach(card => {
+                let h3 = card.querySelector("h3");
+                if (h3) {
+                    let title = h3.innerText.toLowerCase();
+                    if (title.includes(input)) { card.style.display = ""; } else { card.style.display = "none"; }
+                }
+            });
+        }
+        function openVisibleCard(event) {
+            if (event.key === "Enter") {
+                let cards = document.querySelectorAll(".card");
+                for (let i = 0; i < cards.length; i++) {
+                    if (cards[i].style.display !== "none") {
+                        let link = cards[i].getAttribute("href");
+                        window.open(link, "_blank");
+                        break;
+                    }
+                }
+            }
+        }
+    </script>
+</body>
+</html>
